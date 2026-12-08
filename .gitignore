@@ -1,0 +1,13 @@
+# Dataset (download from the course release, not stored here)
+data/
+# Trained weights (too large for git)
+checkpoints/
+*.pt
+# Local environment and editor files
+.venv/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+# Old notebook copies
+backups/

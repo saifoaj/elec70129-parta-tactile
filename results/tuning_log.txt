@@ -1,0 +1,494 @@
+is_shear    0    1
+split             
+test      200  200
+train     600  600
+val       200  200
+one batch: (32, 3, 120, 160) (32, 3)
+train targets mean: [ 0.  0. -0.]  std: [1. 1. 1.]
+val loss of always predicting the training mean: 1.1491
+smallcnn: output (32, 3), 98,307 parameters
+smallresnet: output (32, 3), 305,667 parameters
+resnet18: output (32, 3), 11,178,051 parameters
+mobilenetv3_bn01: output (32, 3), 1,520,931 parameters
+smallresnet, stage 1: 180 runs to do (0 already done)
+[1/180] lr 0.0001  wd 0.0001  batch 16  epochs 60  seed 42: val loss 0.0872 (epoch 59)   ~403 min left in this block
+[2/180] lr 0.0001  wd 0.0001  batch 16  epochs 60  seed 43: val loss 0.0969 (epoch 60)   ~396 min left in this block
+[3/180] lr 0.0001  wd 0.0001  batch 16  epochs 60  seed 44: val loss 0.0956 (epoch 58)   ~394 min left in this block
+[4/180] lr 0.0001  wd 0.0001  batch 32  epochs 60  seed 42: val loss 0.0932 (epoch 59)   ~390 min left in this block
+[5/180] lr 0.0001  wd 0.0001  batch 32  epochs 60  seed 43: val loss 0.1042 (epoch 60)   ~387 min left in this block
+[6/180] lr 0.0001  wd 0.0001  batch 32  epochs 60  seed 44: val loss 0.1077 (epoch 59)   ~385 min left in this block
+[7/180] lr 0.0001  wd 0.0001  batch 64  epochs 60  seed 42: val loss 0.0999 (epoch 59)   ~382 min left in this block
+[8/180] lr 0.0001  wd 0.0001  batch 64  epochs 60  seed 43: val loss 0.1172 (epoch 56)   ~378 min left in this block
+[9/180] lr 0.0001  wd 0.0001  batch 64  epochs 60  seed 44: val loss 0.1191 (epoch 52)   ~375 min left in this block
+[10/180] lr 0.0001  wd 0.001  batch 16  epochs 60  seed 42: val loss 0.0853 (epoch 59)   ~373 min left in this block
+[11/180] lr 0.0001  wd 0.001  batch 16  epochs 60  seed 43: val loss 0.0958 (epoch 60)   ~372 min left in this block
+[12/180] lr 0.0001  wd 0.001  batch 16  epochs 60  seed 44: val loss 0.0988 (epoch 58)   ~370 min left in this block
+[13/180] lr 0.0001  wd 0.001  batch 32  epochs 60  seed 42: val loss 0.0926 (epoch 59)   ~367 min left in this block
+[14/180] lr 0.0001  wd 0.001  batch 32  epochs 60  seed 43: val loss 0.1037 (epoch 60)   ~365 min left in this block
+[15/180] lr 0.0001  wd 0.001  batch 32  epochs 60  seed 44: val loss 0.1085 (epoch 59)   ~362 min left in this block
+[16/180] lr 0.0001  wd 0.001  batch 64  epochs 60  seed 42: val loss 0.1009 (epoch 59)   ~359 min left in this block
+[17/180] lr 0.0001  wd 0.001  batch 64  epochs 60  seed 43: val loss 0.1176 (epoch 56)   ~356 min left in this block
+[18/180] lr 0.0001  wd 0.001  batch 64  epochs 60  seed 44: val loss 0.1186 (epoch 52)   ~354 min left in this block
+[19/180] lr 0.0001  wd 0.01  batch 16  epochs 60  seed 42: val loss 0.0872 (epoch 59)   ~352 min left in this block
+[20/180] lr 0.0001  wd 0.01  batch 16  epochs 60  seed 43: val loss 0.0985 (epoch 60)   ~350 min left in this block
+[21/180] lr 0.0001  wd 0.01  batch 16  epochs 60  seed 44: val loss 0.0970 (epoch 58)   ~348 min left in this block
+[22/180] lr 0.0001  wd 0.01  batch 32  epochs 60  seed 42: val loss 0.0930 (epoch 59)   ~345 min left in this block
+[23/180] lr 0.0001  wd 0.01  batch 32  epochs 60  seed 43: val loss 0.1040 (epoch 60)   ~343 min left in this block
+[24/180] lr 0.0001  wd 0.01  batch 32  epochs 60  seed 44: val loss 0.1060 (epoch 59)   ~341 min left in this block
+[25/180] lr 0.0001  wd 0.01  batch 64  epochs 60  seed 42: val loss 0.1001 (epoch 59)   ~339 min left in this block
+[26/180] lr 0.0001  wd 0.01  batch 64  epochs 60  seed 43: val loss 0.1175 (epoch 60)   ~336 min left in this block
+[27/180] lr 0.0001  wd 0.01  batch 64  epochs 60  seed 44: val loss 0.1196 (epoch 52)   ~333 min left in this block
+[28/180] lr 0.0001  wd 0.1  batch 16  epochs 60  seed 42: val loss 0.0868 (epoch 59)   ~331 min left in this block
+[29/180] lr 0.0001  wd 0.1  batch 16  epochs 60  seed 43: val loss 0.0956 (epoch 60)   ~329 min left in this block
+[30/180] lr 0.0001  wd 0.1  batch 16  epochs 60  seed 44: val loss 0.0995 (epoch 58)   ~328 min left in this block
+[31/180] lr 0.0001  wd 0.1  batch 32  epochs 60  seed 42: val loss 0.0911 (epoch 59)   ~325 min left in this block
+[32/180] lr 0.0001  wd 0.1  batch 32  epochs 60  seed 43: val loss 0.1057 (epoch 60)   ~323 min left in this block
+[33/180] lr 0.0001  wd 0.1  batch 32  epochs 60  seed 44: val loss 0.1070 (epoch 59)   ~321 min left in this block
+[34/180] lr 0.0001  wd 0.1  batch 64  epochs 60  seed 42: val loss 0.0999 (epoch 59)   ~318 min left in this block
+[35/180] lr 0.0001  wd 0.1  batch 64  epochs 60  seed 43: val loss 0.1166 (epoch 60)   ~316 min left in this block
+[36/180] lr 0.0001  wd 0.1  batch 64  epochs 60  seed 44: val loss 0.1189 (epoch 52)   ~314 min left in this block
+[37/180] lr 0.0003  wd 0.0001  batch 16  epochs 60  seed 42: val loss 0.0650 (epoch 59)   ~312 min left in this block
+[38/180] lr 0.0003  wd 0.0001  batch 16  epochs 60  seed 43: val loss 0.0736 (epoch 60)   ~310 min left in this block
+[39/180] lr 0.0003  wd 0.0001  batch 16  epochs 60  seed 44: val loss 0.0733 (epoch 58)   ~308 min left in this block
+[40/180] lr 0.0003  wd 0.0001  batch 32  epochs 60  seed 42: val loss 0.0780 (epoch 59)   ~306 min left in this block
+[41/180] lr 0.0003  wd 0.0001  batch 32  epochs 60  seed 43: val loss 0.0806 (epoch 60)   ~303 min left in this block
+[42/180] lr 0.0003  wd 0.0001  batch 32  epochs 60  seed 44: val loss 0.0821 (epoch 59)   ~301 min left in this block
+[43/180] lr 0.0003  wd 0.0001  batch 64  epochs 60  seed 42: val loss 0.0827 (epoch 59)   ~299 min left in this block
+[44/180] lr 0.0003  wd 0.0001  batch 64  epochs 60  seed 43: val loss 0.0884 (epoch 60)   ~296 min left in this block
+[45/180] lr 0.0003  wd 0.0001  batch 64  epochs 60  seed 44: val loss 0.0888 (epoch 56)   ~294 min left in this block
+[46/180] lr 0.0003  wd 0.001  batch 16  epochs 60  seed 42: val loss 0.0666 (epoch 59)   ~292 min left in this block
+[47/180] lr 0.0003  wd 0.001  batch 16  epochs 60  seed 43: val loss 0.0710 (epoch 60)   ~292 min left in this block
+[48/180] lr 0.0003  wd 0.001  batch 16  epochs 60  seed 44: val loss 0.0702 (epoch 58)   ~293 min left in this block
+[49/180] lr 0.0003  wd 0.001  batch 32  epochs 60  seed 42: val loss 0.0773 (epoch 59)   ~293 min left in this block
+[50/180] lr 0.0003  wd 0.001  batch 32  epochs 60  seed 43: val loss 0.0798 (epoch 60)   ~291 min left in this block
+[51/180] lr 0.0003  wd 0.001  batch 32  epochs 60  seed 44: val loss 0.0838 (epoch 59)   ~288 min left in this block
+[52/180] lr 0.0003  wd 0.001  batch 64  epochs 60  seed 42: val loss 0.0830 (epoch 59)   ~286 min left in this block
+[53/180] lr 0.0003  wd 0.001  batch 64  epochs 60  seed 43: val loss 0.0917 (epoch 60)   ~283 min left in this block
+[54/180] lr 0.0003  wd 0.001  batch 64  epochs 60  seed 44: val loss 0.0918 (epoch 56)   ~281 min left in this block
+[55/180] lr 0.0003  wd 0.01  batch 16  epochs 60  seed 42: val loss 0.0693 (epoch 59)   ~279 min left in this block
+[56/180] lr 0.0003  wd 0.01  batch 16  epochs 60  seed 43: val loss 0.0725 (epoch 60)   ~276 min left in this block
+[57/180] lr 0.0003  wd 0.01  batch 16  epochs 60  seed 44: val loss 0.0723 (epoch 58)   ~274 min left in this block
+[58/180] lr 0.0003  wd 0.01  batch 32  epochs 60  seed 42: val loss 0.0778 (epoch 59)   ~272 min left in this block
+[59/180] lr 0.0003  wd 0.01  batch 32  epochs 60  seed 43: val loss 0.0799 (epoch 60)   ~269 min left in this block
+[60/180] lr 0.0003  wd 0.01  batch 32  epochs 60  seed 44: val loss 0.0842 (epoch 59)   ~267 min left in this block
+[61/180] lr 0.0003  wd 0.01  batch 64  epochs 60  seed 42: val loss 0.0852 (epoch 59)   ~265 min left in this block
+[62/180] lr 0.0003  wd 0.01  batch 64  epochs 60  seed 43: val loss 0.0911 (epoch 60)   ~262 min left in this block
+[63/180] lr 0.0003  wd 0.01  batch 64  epochs 60  seed 44: val loss 0.0914 (epoch 56)   ~260 min left in this block
+[64/180] lr 0.0003  wd 0.1  batch 16  epochs 60  seed 42: val loss 0.0678 (epoch 59)   ~258 min left in this block
+[65/180] lr 0.0003  wd 0.1  batch 16  epochs 60  seed 43: val loss 0.0762 (epoch 60)   ~255 min left in this block
+[66/180] lr 0.0003  wd 0.1  batch 16  epochs 60  seed 44: val loss 0.0739 (epoch 59)   ~253 min left in this block
+[67/180] lr 0.0003  wd 0.1  batch 32  epochs 60  seed 42: val loss 0.0762 (epoch 59)   ~251 min left in this block
+[68/180] lr 0.0003  wd 0.1  batch 32  epochs 60  seed 43: val loss 0.0807 (epoch 60)   ~249 min left in this block
+[69/180] lr 0.0003  wd 0.1  batch 32  epochs 60  seed 44: val loss 0.0788 (epoch 59)   ~246 min left in this block
+[70/180] lr 0.0003  wd 0.1  batch 64  epochs 60  seed 42: val loss 0.0839 (epoch 59)   ~244 min left in this block
+[71/180] lr 0.0003  wd 0.1  batch 64  epochs 60  seed 43: val loss 0.0913 (epoch 60)   ~241 min left in this block
+[72/180] lr 0.0003  wd 0.1  batch 64  epochs 60  seed 44: val loss 0.0930 (epoch 56)   ~239 min left in this block
+[73/180] lr 0.001  wd 0.0001  batch 16  epochs 60  seed 42: val loss 0.0436 (epoch 59)   ~237 min left in this block
+[74/180] lr 0.001  wd 0.0001  batch 16  epochs 60  seed 43: val loss 0.0473 (epoch 60)   ~235 min left in this block
+[75/180] lr 0.001  wd 0.0001  batch 16  epochs 60  seed 44: val loss 0.0458 (epoch 59)   ~233 min left in this block
+[76/180] lr 0.001  wd 0.0001  batch 32  epochs 60  seed 42: val loss 0.0531 (epoch 59)   ~230 min left in this block
+[77/180] lr 0.001  wd 0.0001  batch 32  epochs 60  seed 43: val loss 0.0552 (epoch 60)   ~228 min left in this block
+[78/180] lr 0.001  wd 0.0001  batch 32  epochs 60  seed 44: val loss 0.0548 (epoch 58)   ~226 min left in this block
+[79/180] lr 0.001  wd 0.0001  batch 64  epochs 60  seed 42: val loss 0.0601 (epoch 59)   ~223 min left in this block
+[80/180] lr 0.001  wd 0.0001  batch 64  epochs 60  seed 43: val loss 0.0612 (epoch 60)   ~221 min left in this block
+[81/180] lr 0.001  wd 0.0001  batch 64  epochs 60  seed 44: val loss 0.0607 (epoch 59)   ~219 min left in this block
+[82/180] lr 0.001  wd 0.001  batch 16  epochs 60  seed 42: val loss 0.0435 (epoch 59)   ~217 min left in this block
+[83/180] lr 0.001  wd 0.001  batch 16  epochs 60  seed 43: val loss 0.0450 (epoch 60)   ~214 min left in this block
+[84/180] lr 0.001  wd 0.001  batch 16  epochs 60  seed 44: val loss 0.0478 (epoch 59)   ~212 min left in this block
+[85/180] lr 0.001  wd 0.001  batch 32  epochs 60  seed 42: val loss 0.0565 (epoch 59)   ~210 min left in this block
+[86/180] lr 0.001  wd 0.001  batch 32  epochs 60  seed 43: val loss 0.0534 (epoch 60)   ~207 min left in this block
+[87/180] lr 0.001  wd 0.001  batch 32  epochs 60  seed 44: val loss 0.0548 (epoch 59)   ~205 min left in this block
+[88/180] lr 0.001  wd 0.001  batch 64  epochs 60  seed 42: val loss 0.0570 (epoch 59)   ~203 min left in this block
+[89/180] lr 0.001  wd 0.001  batch 64  epochs 60  seed 43: val loss 0.0626 (epoch 60)   ~200 min left in this block
+[90/180] lr 0.001  wd 0.001  batch 64  epochs 60  seed 44: val loss 0.0613 (epoch 59)   ~198 min left in this block
+[91/180] lr 0.001  wd 0.01  batch 16  epochs 60  seed 42: val loss 0.0430 (epoch 59)   ~196 min left in this block
+[92/180] lr 0.001  wd 0.01  batch 16  epochs 60  seed 43: val loss 0.0473 (epoch 60)   ~194 min left in this block
+[93/180] lr 0.001  wd 0.01  batch 16  epochs 60  seed 44: val loss 0.0480 (epoch 57)   ~192 min left in this block
+[94/180] lr 0.001  wd 0.01  batch 32  epochs 60  seed 42: val loss 0.0529 (epoch 59)   ~189 min left in this block
+[95/180] lr 0.001  wd 0.01  batch 32  epochs 60  seed 43: val loss 0.0554 (epoch 60)   ~187 min left in this block
+[96/180] lr 0.001  wd 0.01  batch 32  epochs 60  seed 44: val loss 0.0561 (epoch 59)   ~185 min left in this block
+[97/180] lr 0.001  wd 0.01  batch 64  epochs 60  seed 42: val loss 0.0531 (epoch 59)   ~183 min left in this block
+[98/180] lr 0.001  wd 0.01  batch 64  epochs 60  seed 43: val loss 0.0617 (epoch 60)   ~180 min left in this block
+[99/180] lr 0.001  wd 0.01  batch 64  epochs 60  seed 44: val loss 0.0646 (epoch 59)   ~178 min left in this block
+[100/180] lr 0.001  wd 0.1  batch 16  epochs 60  seed 42: val loss 0.0466 (epoch 59)   ~176 min left in this block
+[101/180] lr 0.001  wd 0.1  batch 16  epochs 60  seed 43: val loss 0.0459 (epoch 60)   ~174 min left in this block
+[102/180] lr 0.001  wd 0.1  batch 16  epochs 60  seed 44: val loss 0.0507 (epoch 56)   ~171 min left in this block
+[103/180] lr 0.001  wd 0.1  batch 32  epochs 60  seed 42: val loss 0.0531 (epoch 59)   ~169 min left in this block
+[104/180] lr 0.001  wd 0.1  batch 32  epochs 60  seed 43: val loss 0.0561 (epoch 60)   ~167 min left in this block
+[105/180] lr 0.001  wd 0.1  batch 32  epochs 60  seed 44: val loss 0.0529 (epoch 59)   ~165 min left in this block
+[106/180] lr 0.001  wd 0.1  batch 64  epochs 60  seed 42: val loss 0.0567 (epoch 59)   ~163 min left in this block
+[107/180] lr 0.001  wd 0.1  batch 64  epochs 60  seed 43: val loss 0.0617 (epoch 60)   ~160 min left in this block
+[108/180] lr 0.001  wd 0.1  batch 64  epochs 60  seed 44: val loss 0.0624 (epoch 59)   ~158 min left in this block
+[109/180] lr 0.003  wd 0.0001  batch 16  epochs 60  seed 42: val loss 0.0481 (epoch 59)   ~156 min left in this block
+[110/180] lr 0.003  wd 0.0001  batch 16  epochs 60  seed 43: val loss 0.0394 (epoch 60)   ~154 min left in this block
+[111/180] lr 0.003  wd 0.0001  batch 16  epochs 60  seed 44: val loss 0.0463 (epoch 58)   ~152 min left in this block
+[112/180] lr 0.003  wd 0.0001  batch 32  epochs 60  seed 42: val loss 0.0523 (epoch 59)   ~149 min left in this block
+[113/180] lr 0.003  wd 0.0001  batch 32  epochs 60  seed 43: val loss 0.0416 (epoch 60)   ~147 min left in this block
+[114/180] lr 0.003  wd 0.0001  batch 32  epochs 60  seed 44: val loss 0.0483 (epoch 59)   ~145 min left in this block
+[115/180] lr 0.003  wd 0.0001  batch 64  epochs 60  seed 42: val loss 0.0552 (epoch 59)   ~143 min left in this block
+[116/180] lr 0.003  wd 0.0001  batch 64  epochs 60  seed 43: val loss 0.0459 (epoch 60)   ~141 min left in this block
+[117/180] lr 0.003  wd 0.0001  batch 64  epochs 60  seed 44: val loss 0.0508 (epoch 59)   ~138 min left in this block
+[118/180] lr 0.003  wd 0.001  batch 16  epochs 60  seed 42: val loss 0.0445 (epoch 59)   ~136 min left in this block
+[119/180] lr 0.003  wd 0.001  batch 16  epochs 60  seed 43: val loss 0.0430 (epoch 60)   ~134 min left in this block
+[120/180] lr 0.003  wd 0.001  batch 16  epochs 60  seed 44: val loss 0.0493 (epoch 58)   ~132 min left in this block
+[121/180] lr 0.003  wd 0.001  batch 32  epochs 60  seed 42: val loss 0.0546 (epoch 59)   ~130 min left in this block
+[122/180] lr 0.003  wd 0.001  batch 32  epochs 60  seed 43: val loss 0.0389 (epoch 60)   ~127 min left in this block
+[123/180] lr 0.003  wd 0.001  batch 32  epochs 60  seed 44: val loss 0.0470 (epoch 58)   ~125 min left in this block
+[124/180] lr 0.003  wd 0.001  batch 64  epochs 60  seed 42: val loss 0.0541 (epoch 59)   ~123 min left in this block
+[125/180] lr 0.003  wd 0.001  batch 64  epochs 60  seed 43: val loss 0.0466 (epoch 60)   ~121 min left in this block
+[126/180] lr 0.003  wd 0.001  batch 64  epochs 60  seed 44: val loss 0.0502 (epoch 59)   ~118 min left in this block
+[127/180] lr 0.003  wd 0.01  batch 16  epochs 60  seed 42: val loss 0.0454 (epoch 59)   ~116 min left in this block
+[128/180] lr 0.003  wd 0.01  batch 16  epochs 60  seed 43: val loss 0.0409 (epoch 60)   ~114 min left in this block
+[129/180] lr 0.003  wd 0.01  batch 16  epochs 60  seed 44: val loss 0.0456 (epoch 58)   ~112 min left in this block
+[130/180] lr 0.003  wd 0.01  batch 32  epochs 60  seed 42: val loss 0.0543 (epoch 59)   ~110 min left in this block
+[131/180] lr 0.003  wd 0.01  batch 32  epochs 60  seed 43: val loss 0.0417 (epoch 60)   ~107 min left in this block
+[132/180] lr 0.003  wd 0.01  batch 32  epochs 60  seed 44: val loss 0.0490 (epoch 59)   ~105 min left in this block
+[133/180] lr 0.003  wd 0.01  batch 64  epochs 60  seed 42: val loss 0.0558 (epoch 59)   ~103 min left in this block
+[134/180] lr 0.003  wd 0.01  batch 64  epochs 60  seed 43: val loss 0.0450 (epoch 60)   ~101 min left in this block
+[135/180] lr 0.003  wd 0.01  batch 64  epochs 60  seed 44: val loss 0.0486 (epoch 59)   ~99 min left in this block
+[136/180] lr 0.003  wd 0.1  batch 16  epochs 60  seed 42: val loss 0.0408 (epoch 59)   ~96 min left in this block
+[137/180] lr 0.003  wd 0.1  batch 16  epochs 60  seed 43: val loss 0.0380 (epoch 60)   ~94 min left in this block
+[138/180] lr 0.003  wd 0.1  batch 16  epochs 60  seed 44: val loss 0.0447 (epoch 59)   ~92 min left in this block
+[139/180] lr 0.003  wd 0.1  batch 32  epochs 60  seed 42: val loss 0.0499 (epoch 59)   ~90 min left in this block
+[140/180] lr 0.003  wd 0.1  batch 32  epochs 60  seed 43: val loss 0.0390 (epoch 60)   ~88 min left in this block
+[141/180] lr 0.003  wd 0.1  batch 32  epochs 60  seed 44: val loss 0.0478 (epoch 58)   ~85 min left in this block
+[142/180] lr 0.003  wd 0.1  batch 64  epochs 60  seed 42: val loss 0.0523 (epoch 59)   ~83 min left in this block
+[143/180] lr 0.003  wd 0.1  batch 64  epochs 60  seed 43: val loss 0.0449 (epoch 60)   ~81 min left in this block
+[144/180] lr 0.003  wd 0.1  batch 64  epochs 60  seed 44: val loss 0.0527 (epoch 59)   ~79 min left in this block
+[145/180] lr 0.01  wd 0.0001  batch 16  epochs 60  seed 42: val loss 0.0533 (epoch 59)   ~77 min left in this block
+[146/180] lr 0.01  wd 0.0001  batch 16  epochs 60  seed 43: val loss 0.0515 (epoch 51)   ~74 min left in this block
+[147/180] lr 0.01  wd 0.0001  batch 16  epochs 60  seed 44: val loss 0.0554 (epoch 58)   ~72 min left in this block
+[148/180] lr 0.01  wd 0.0001  batch 32  epochs 60  seed 42: val loss 0.0520 (epoch 59)   ~70 min left in this block
+[149/180] lr 0.01  wd 0.0001  batch 32  epochs 60  seed 43: val loss 0.0541 (epoch 56)   ~68 min left in this block
+[150/180] lr 0.01  wd 0.0001  batch 32  epochs 60  seed 44: val loss 0.0512 (epoch 59)   ~66 min left in this block
+[151/180] lr 0.01  wd 0.0001  batch 64  epochs 60  seed 42: val loss 0.0591 (epoch 59)   ~63 min left in this block
+[152/180] lr 0.01  wd 0.0001  batch 64  epochs 60  seed 43: val loss 0.0623 (epoch 59)   ~61 min left in this block
+[153/180] lr 0.01  wd 0.0001  batch 64  epochs 60  seed 44: val loss 0.0576 (epoch 59)   ~59 min left in this block
+[154/180] lr 0.01  wd 0.001  batch 16  epochs 60  seed 42: val loss 0.0544 (epoch 59)   ~57 min left in this block
+[155/180] lr 0.01  wd 0.001  batch 16  epochs 60  seed 43: val loss 0.0504 (epoch 60)   ~55 min left in this block
+[156/180] lr 0.01  wd 0.001  batch 16  epochs 60  seed 44: val loss 0.0410 (epoch 58)   ~52 min left in this block
+[157/180] lr 0.01  wd 0.001  batch 32  epochs 60  seed 42: val loss 0.0520 (epoch 59)   ~50 min left in this block
+[158/180] lr 0.01  wd 0.001  batch 32  epochs 60  seed 43: val loss 0.0500 (epoch 60)   ~48 min left in this block
+[159/180] lr 0.01  wd 0.001  batch 32  epochs 60  seed 44: val loss 0.0516 (epoch 59)   ~46 min left in this block
+[160/180] lr 0.01  wd 0.001  batch 64  epochs 60  seed 42: val loss 0.0599 (epoch 59)   ~44 min left in this block
+[161/180] lr 0.01  wd 0.001  batch 64  epochs 60  seed 43: val loss 0.0528 (epoch 59)   ~41 min left in this block
+[162/180] lr 0.01  wd 0.001  batch 64  epochs 60  seed 44: val loss 0.0628 (epoch 59)   ~39 min left in this block
+[163/180] lr 0.01  wd 0.01  batch 16  epochs 60  seed 42: val loss 0.0470 (epoch 59)   ~37 min left in this block
+[164/180] lr 0.01  wd 0.01  batch 16  epochs 60  seed 43: val loss 0.0491 (epoch 60)   ~35 min left in this block
+[165/180] lr 0.01  wd 0.01  batch 16  epochs 60  seed 44: val loss 0.0514 (epoch 58)   ~33 min left in this block
+[166/180] lr 0.01  wd 0.01  batch 32  epochs 60  seed 42: val loss 0.0548 (epoch 59)   ~31 min left in this block
+[167/180] lr 0.01  wd 0.01  batch 32  epochs 60  seed 43: val loss 0.0490 (epoch 60)   ~28 min left in this block
+[168/180] lr 0.01  wd 0.01  batch 32  epochs 60  seed 44: val loss 0.0522 (epoch 58)   ~26 min left in this block
+[169/180] lr 0.01  wd 0.01  batch 64  epochs 60  seed 42: val loss 0.0579 (epoch 59)   ~24 min left in this block
+[170/180] lr 0.01  wd 0.01  batch 64  epochs 60  seed 43: val loss 0.0597 (epoch 59)   ~22 min left in this block
+[171/180] lr 0.01  wd 0.01  batch 64  epochs 60  seed 44: val loss 0.0678 (epoch 56)   ~20 min left in this block
+[172/180] lr 0.01  wd 0.1  batch 16  epochs 60  seed 42: val loss 0.0435 (epoch 59)   ~17 min left in this block
+[173/180] lr 0.01  wd 0.1  batch 16  epochs 60  seed 43: val loss 0.0455 (epoch 60)   ~15 min left in this block
+[174/180] lr 0.01  wd 0.1  batch 16  epochs 60  seed 44: val loss 0.0448 (epoch 56)   ~13 min left in this block
+[175/180] lr 0.01  wd 0.1  batch 32  epochs 60  seed 42: val loss 0.0482 (epoch 59)   ~11 min left in this block
+[176/180] lr 0.01  wd 0.1  batch 32  epochs 60  seed 43: val loss 0.0490 (epoch 60)   ~9 min left in this block
+[177/180] lr 0.01  wd 0.1  batch 32  epochs 60  seed 44: val loss 0.0458 (epoch 59)   ~7 min left in this block
+[178/180] lr 0.01  wd 0.1  batch 64  epochs 60  seed 42: val loss 0.0467 (epoch 59)   ~4 min left in this block
+[179/180] lr 0.01  wd 0.1  batch 64  epochs 60  seed 43: val loss 0.0489 (epoch 59)   ~2 min left in this block
+[180/180] lr 0.01  wd 0.1  batch 64  epochs 60  seed 44: val loss 0.0542 (epoch 59)   ~0 min left in this block
+smallresnet stage 1 winner: lr 0.003, wd 0.1, batch 16: val loss 0.0412 (std 0.0034)
+   edge rule: wd winner 0.1 is the largest value -> adding 1
+   edge rule: bs winner 16 is the smallest value -> adding 8
+smallresnet, stage 1: 120 runs to do (180 already done)
+[1/120] lr 0.0001  wd 0.0001  batch 8  epochs 60  seed 42: val loss 0.0811 (epoch 59)   ~284 min left in this block
+[2/120] lr 0.0001  wd 0.0001  batch 8  epochs 60  seed 43: val loss 0.0911 (epoch 60)   ~280 min left in this block
+[3/120] lr 0.0001  wd 0.0001  batch 8  epochs 60  seed 44: val loss 0.0916 (epoch 56)   ~277 min left in this block
+[4/120] lr 0.0001  wd 0.001  batch 8  epochs 60  seed 42: val loss 0.0819 (epoch 59)   ~274 min left in this block
+[5/120] lr 0.0001  wd 0.001  batch 8  epochs 60  seed 43: val loss 0.0910 (epoch 60)   ~289 min left in this block
+[6/120] lr 0.0001  wd 0.001  batch 8  epochs 60  seed 44: val loss 0.0868 (epoch 56)   ~283 min left in this block
+[7/120] lr 0.0001  wd 0.01  batch 8  epochs 60  seed 42: val loss 0.0818 (epoch 59)   ~278 min left in this block
+[8/120] lr 0.0001  wd 0.01  batch 8  epochs 60  seed 43: val loss 0.0915 (epoch 60)   ~274 min left in this block
+[9/120] lr 0.0001  wd 0.01  batch 8  epochs 60  seed 44: val loss 0.0876 (epoch 56)   ~270 min left in this block
+[10/120] lr 0.0001  wd 0.1  batch 8  epochs 60  seed 42: val loss 0.0806 (epoch 59)   ~266 min left in this block
+[11/120] lr 0.0001  wd 0.1  batch 8  epochs 60  seed 43: val loss 0.0919 (epoch 60)   ~263 min left in this block
+[12/120] lr 0.0001  wd 0.1  batch 8  epochs 60  seed 44: val loss 0.0874 (epoch 56)   ~260 min left in this block
+[13/120] lr 0.0001  wd 1  batch 8  epochs 60  seed 42: val loss 0.0896 (epoch 59)   ~257 min left in this block
+[14/120] lr 0.0001  wd 1  batch 8  epochs 60  seed 43: val loss 0.0947 (epoch 60)   ~254 min left in this block
+[15/120] lr 0.0001  wd 1  batch 8  epochs 60  seed 44: val loss 0.0933 (epoch 56)   ~251 min left in this block
+[16/120] lr 0.0001  wd 1  batch 16  epochs 60  seed 42: val loss 0.0901 (epoch 59)   ~247 min left in this block
+[17/120] lr 0.0001  wd 1  batch 16  epochs 60  seed 43: val loss 0.1016 (epoch 60)   ~243 min left in this block
+[18/120] lr 0.0001  wd 1  batch 16  epochs 60  seed 44: val loss 0.0988 (epoch 58)   ~240 min left in this block
+[19/120] lr 0.0001  wd 1  batch 32  epochs 60  seed 42: val loss 0.0959 (epoch 59)   ~236 min left in this block
+[20/120] lr 0.0001  wd 1  batch 32  epochs 60  seed 43: val loss 0.1076 (epoch 60)   ~233 min left in this block
+[21/120] lr 0.0001  wd 1  batch 32  epochs 60  seed 44: val loss 0.1082 (epoch 59)   ~230 min left in this block
+[22/120] lr 0.0001  wd 1  batch 64  epochs 60  seed 42: val loss 0.1007 (epoch 59)   ~226 min left in this block
+[23/120] lr 0.0001  wd 1  batch 64  epochs 60  seed 43: val loss 0.1171 (epoch 60)   ~223 min left in this block
+[24/120] lr 0.0001  wd 1  batch 64  epochs 60  seed 44: val loss 0.1202 (epoch 55)   ~220 min left in this block
+[25/120] lr 0.0003  wd 0.0001  batch 8  epochs 60  seed 42: val loss 0.0638 (epoch 59)   ~218 min left in this block
+[26/120] lr 0.0003  wd 0.0001  batch 8  epochs 60  seed 43: val loss 0.0684 (epoch 60)   ~216 min left in this block
+[27/120] lr 0.0003  wd 0.0001  batch 8  epochs 60  seed 44: val loss 0.0665 (epoch 59)   ~214 min left in this block
+[28/120] lr 0.0003  wd 0.001  batch 8  epochs 60  seed 42: val loss 0.0600 (epoch 59)   ~211 min left in this block
+[29/120] lr 0.0003  wd 0.001  batch 8  epochs 60  seed 43: val loss 0.0658 (epoch 60)   ~209 min left in this block
+[30/120] lr 0.0003  wd 0.001  batch 8  epochs 60  seed 44: val loss 0.0670 (epoch 59)   ~207 min left in this block
+[31/120] lr 0.0003  wd 0.01  batch 8  epochs 60  seed 42: val loss 0.0606 (epoch 59)   ~205 min left in this block
+[32/120] lr 0.0003  wd 0.01  batch 8  epochs 60  seed 43: val loss 0.0653 (epoch 60)   ~202 min left in this block
+[33/120] lr 0.0003  wd 0.01  batch 8  epochs 60  seed 44: val loss 0.0645 (epoch 59)   ~200 min left in this block
+[34/120] lr 0.0003  wd 0.1  batch 8  epochs 60  seed 42: val loss 0.0615 (epoch 59)   ~198 min left in this block
+[35/120] lr 0.0003  wd 0.1  batch 8  epochs 60  seed 43: val loss 0.0702 (epoch 60)   ~196 min left in this block
+[36/120] lr 0.0003  wd 0.1  batch 8  epochs 60  seed 44: val loss 0.0651 (epoch 59)   ~194 min left in this block
+[37/120] lr 0.0003  wd 1  batch 8  epochs 60  seed 42: val loss 0.0769 (epoch 59)   ~191 min left in this block
+[38/120] lr 0.0003  wd 1  batch 8  epochs 60  seed 43: val loss 0.0787 (epoch 60)   ~189 min left in this block
+[39/120] lr 0.0003  wd 1  batch 8  epochs 60  seed 44: val loss 0.0758 (epoch 59)   ~187 min left in this block
+[40/120] lr 0.0003  wd 1  batch 16  epochs 60  seed 42: val loss 0.0777 (epoch 59)   ~184 min left in this block
+[41/120] lr 0.0003  wd 1  batch 16  epochs 60  seed 43: val loss 0.0839 (epoch 60)   ~182 min left in this block
+[42/120] lr 0.0003  wd 1  batch 16  epochs 60  seed 44: val loss 0.0783 (epoch 56)   ~179 min left in this block
+[43/120] lr 0.0003  wd 1  batch 32  epochs 60  seed 42: val loss 0.0828 (epoch 59)   ~177 min left in this block
+[44/120] lr 0.0003  wd 1  batch 32  epochs 60  seed 43: val loss 0.0885 (epoch 60)   ~174 min left in this block
+[45/120] lr 0.0003  wd 1  batch 32  epochs 60  seed 44: val loss 0.0861 (epoch 59)   ~171 min left in this block
+[46/120] lr 0.0003  wd 1  batch 64  epochs 60  seed 42: val loss 0.0857 (epoch 59)   ~169 min left in this block
+[47/120] lr 0.0003  wd 1  batch 64  epochs 60  seed 43: val loss 0.0961 (epoch 60)   ~166 min left in this block
+[48/120] lr 0.0003  wd 1  batch 64  epochs 60  seed 44: val loss 0.0925 (epoch 59)   ~164 min left in this block
+[49/120] lr 0.001  wd 0.0001  batch 8  epochs 60  seed 42: val loss 0.0412 (epoch 59)   ~161 min left in this block
+[50/120] lr 0.001  wd 0.0001  batch 8  epochs 60  seed 43: val loss 0.0394 (epoch 60)   ~159 min left in this block
+[51/120] lr 0.001  wd 0.0001  batch 8  epochs 60  seed 44: val loss 0.0387 (epoch 59)   ~157 min left in this block
+[52/120] lr 0.001  wd 0.001  batch 8  epochs 60  seed 42: val loss 0.0445 (epoch 59)   ~155 min left in this block
+[53/120] lr 0.001  wd 0.001  batch 8  epochs 60  seed 43: val loss 0.0381 (epoch 60)   ~153 min left in this block
+[54/120] lr 0.001  wd 0.001  batch 8  epochs 60  seed 44: val loss 0.0392 (epoch 59)   ~151 min left in this block
+[55/120] lr 0.001  wd 0.01  batch 8  epochs 60  seed 42: val loss 0.0371 (epoch 59)   ~148 min left in this block
+[56/120] lr 0.001  wd 0.01  batch 8  epochs 60  seed 43: val loss 0.0399 (epoch 60)   ~146 min left in this block
+[57/120] lr 0.001  wd 0.01  batch 8  epochs 60  seed 44: val loss 0.0429 (epoch 59)   ~144 min left in this block
+[58/120] lr 0.001  wd 0.1  batch 8  epochs 60  seed 42: val loss 0.0423 (epoch 59)   ~142 min left in this block
+[59/120] lr 0.001  wd 0.1  batch 8  epochs 60  seed 43: val loss 0.0369 (epoch 60)   ~139 min left in this block
+[60/120] lr 0.001  wd 0.1  batch 8  epochs 60  seed 44: val loss 0.0432 (epoch 59)   ~137 min left in this block
+[61/120] lr 0.001  wd 1  batch 8  epochs 60  seed 42: val loss 0.0612 (epoch 59)   ~135 min left in this block
+[62/120] lr 0.001  wd 1  batch 8  epochs 60  seed 43: val loss 0.0632 (epoch 60)   ~133 min left in this block
+[63/120] lr 0.001  wd 1  batch 8  epochs 60  seed 44: val loss 0.0695 (epoch 56)   ~130 min left in this block
+[64/120] lr 0.001  wd 1  batch 16  epochs 60  seed 42: val loss 0.0648 (epoch 59)   ~128 min left in this block
+[65/120] lr 0.001  wd 1  batch 16  epochs 60  seed 43: val loss 0.0578 (epoch 60)   ~126 min left in this block
+[66/120] lr 0.001  wd 1  batch 16  epochs 60  seed 44: val loss 0.0669 (epoch 59)   ~123 min left in this block
+[67/120] lr 0.001  wd 1  batch 32  epochs 60  seed 42: val loss 0.0580 (epoch 59)   ~121 min left in this block
+[68/120] lr 0.001  wd 1  batch 32  epochs 60  seed 43: val loss 0.0588 (epoch 60)   ~118 min left in this block
+[69/120] lr 0.001  wd 1  batch 32  epochs 60  seed 44: val loss 0.0597 (epoch 59)   ~116 min left in this block
+[70/120] lr 0.001  wd 1  batch 64  epochs 60  seed 42: val loss 0.0623 (epoch 59)   ~114 min left in this block
+[71/120] lr 0.001  wd 1  batch 64  epochs 60  seed 43: val loss 0.0630 (epoch 60)   ~111 min left in this block
+[72/120] lr 0.001  wd 1  batch 64  epochs 60  seed 44: val loss 0.0623 (epoch 59)   ~109 min left in this block
+[73/120] lr 0.003  wd 0.0001  batch 8  epochs 60  seed 42: val loss 0.0461 (epoch 59)   ~107 min left in this block
+[74/120] lr 0.003  wd 0.0001  batch 8  epochs 60  seed 43: val loss 0.0421 (epoch 60)   ~104 min left in this block
+[75/120] lr 0.003  wd 0.0001  batch 8  epochs 60  seed 44: val loss 0.0471 (epoch 57)   ~102 min left in this block
+[76/120] lr 0.003  wd 0.001  batch 8  epochs 60  seed 42: val loss 0.0458 (epoch 60)   ~100 min left in this block
+[77/120] lr 0.003  wd 0.001  batch 8  epochs 60  seed 43: val loss 0.0395 (epoch 52)   ~98 min left in this block
+[78/120] lr 0.003  wd 0.001  batch 8  epochs 60  seed 44: val loss 0.0449 (epoch 59)   ~96 min left in this block
+[79/120] lr 0.003  wd 0.01  batch 8  epochs 60  seed 42: val loss 0.0407 (epoch 59)   ~93 min left in this block
+[80/120] lr 0.003  wd 0.01  batch 8  epochs 60  seed 43: val loss 0.0413 (epoch 52)   ~91 min left in this block
+[81/120] lr 0.003  wd 0.01  batch 8  epochs 60  seed 44: val loss 0.0481 (epoch 59)   ~89 min left in this block
+[82/120] lr 0.003  wd 0.1  batch 8  epochs 60  seed 42: val loss 0.0422 (epoch 57)   ~87 min left in this block
+[83/120] lr 0.003  wd 0.1  batch 8  epochs 60  seed 43: val loss 0.0385 (epoch 59)   ~84 min left in this block
+[84/120] lr 0.003  wd 0.1  batch 8  epochs 60  seed 44: val loss 0.0478 (epoch 59)   ~82 min left in this block
+[85/120] lr 0.003  wd 1  batch 8  epochs 60  seed 42: val loss 0.2161 (epoch 59)   ~80 min left in this block
+[86/120] lr 0.003  wd 1  batch 8  epochs 60  seed 43: val loss 0.2243 (epoch 60)   ~78 min left in this block
+[87/120] lr 0.003  wd 1  batch 8  epochs 60  seed 44: val loss 0.7747 (epoch 56)   ~75 min left in this block
+[88/120] lr 0.003  wd 1  batch 16  epochs 60  seed 42: val loss 0.0615 (epoch 59)   ~73 min left in this block
+[89/120] lr 0.003  wd 1  batch 16  epochs 60  seed 43: val loss 0.0670 (epoch 60)   ~71 min left in this block
+[90/120] lr 0.003  wd 1  batch 16  epochs 60  seed 44: val loss 0.0681 (epoch 59)   ~68 min left in this block
+[91/120] lr 0.003  wd 1  batch 32  epochs 60  seed 42: val loss 0.0481 (epoch 59)   ~66 min left in this block
+[92/120] lr 0.003  wd 1  batch 32  epochs 60  seed 43: val loss 0.0477 (epoch 60)   ~64 min left in this block
+[93/120] lr 0.003  wd 1  batch 32  epochs 60  seed 44: val loss 0.0539 (epoch 59)   ~61 min left in this block
+[94/120] lr 0.003  wd 1  batch 64  epochs 60  seed 42: val loss 0.0523 (epoch 59)   ~59 min left in this block
+[95/120] lr 0.003  wd 1  batch 64  epochs 60  seed 43: val loss 0.0426 (epoch 60)   ~57 min left in this block
+[96/120] lr 0.003  wd 1  batch 64  epochs 60  seed 44: val loss 0.0505 (epoch 59)   ~54 min left in this block
+[97/120] lr 0.01  wd 0.0001  batch 8  epochs 60  seed 42: val loss 0.0550 (epoch 59)   ~52 min left in this block
+[98/120] lr 0.01  wd 0.0001  batch 8  epochs 60  seed 43: val loss 0.0560 (epoch 52)   ~50 min left in this block
+[99/120] lr 0.01  wd 0.0001  batch 8  epochs 60  seed 44: val loss 0.0619 (epoch 59)   ~48 min left in this block
+[100/120] lr 0.01  wd 0.001  batch 8  epochs 60  seed 42: val loss 0.0562 (epoch 59)   ~45 min left in this block
+[101/120] lr 0.01  wd 0.001  batch 8  epochs 60  seed 43: val loss 0.0560 (epoch 51)   ~43 min left in this block
+[102/120] lr 0.01  wd 0.001  batch 8  epochs 60  seed 44: val loss 0.0557 (epoch 46)   ~41 min left in this block
+[103/120] lr 0.01  wd 0.01  batch 8  epochs 60  seed 42: val loss 0.0548 (epoch 59)   ~39 min left in this block
+[104/120] lr 0.01  wd 0.01  batch 8  epochs 60  seed 43: val loss 0.0554 (epoch 60)   ~36 min left in this block
+[105/120] lr 0.01  wd 0.01  batch 8  epochs 60  seed 44: val loss 0.0509 (epoch 54)   ~34 min left in this block
+[106/120] lr 0.01  wd 0.1  batch 8  epochs 60  seed 42: val loss 0.0453 (epoch 57)   ~32 min left in this block
+[107/120] lr 0.01  wd 0.1  batch 8  epochs 60  seed 43: val loss 0.0615 (epoch 59)   ~30 min left in this block
+[108/120] lr 0.01  wd 0.1  batch 8  epochs 60  seed 44: val loss 0.0465 (epoch 54)   ~27 min left in this block
+[109/120] lr 0.01  wd 1  batch 8  epochs 60  seed 42: val loss 1.0368 (epoch 3)   ~25 min left in this block
+[110/120] lr 0.01  wd 1  batch 8  epochs 60  seed 43: val loss 1.0597 (epoch 7)   ~23 min left in this block
+[111/120] lr 0.01  wd 1  batch 8  epochs 60  seed 44: val loss 1.1149 (epoch 1)   ~20 min left in this block
+[112/120] lr 0.01  wd 1  batch 16  epochs 60  seed 42: val loss 0.9002 (epoch 17)   ~18 min left in this block
+[113/120] lr 0.01  wd 1  batch 16  epochs 60  seed 43: val loss 0.7941 (epoch 60)   ~16 min left in this block
+[114/120] lr 0.01  wd 1  batch 16  epochs 60  seed 44: val loss 0.8026 (epoch 59)   ~14 min left in this block
+[115/120] lr 0.01  wd 1  batch 32  epochs 60  seed 42: val loss 0.6115 (epoch 59)   ~11 min left in this block
+[116/120] lr 0.01  wd 1  batch 32  epochs 60  seed 43: val loss 0.6269 (epoch 60)   ~9 min left in this block
+[117/120] lr 0.01  wd 1  batch 32  epochs 60  seed 44: val loss 0.7116 (epoch 59)   ~7 min left in this block
+[118/120] lr 0.01  wd 1  batch 64  epochs 60  seed 42: val loss 0.0636 (epoch 59)   ~5 min left in this block
+[119/120] lr 0.01  wd 1  batch 64  epochs 60  seed 43: val loss 0.0713 (epoch 60)   ~2 min left in this block
+[120/120] lr 0.01  wd 1  batch 64  epochs 60  seed 44: val loss 0.0622 (epoch 59)   ~0 min left in this block
+smallresnet stage 1 winner: lr 0.001, wd 0.0001, batch 8: val loss 0.0398 (std 0.0013)
+   edge rule: wd winner 0.0001 is the smallest value -> adding 1e-05
+   edge rule: bs winner 8 is the smallest value -> adding 4
+smallresnet, stage 1: 150 runs to do (300 already done)
+[1/150] lr 0.0001  wd 1e-05  batch 4  epochs 60  seed 42: val loss 0.0758 (epoch 57)   ~424 min left in this block
+[2/150] lr 0.0001  wd 1e-05  batch 4  epochs 60  seed 43: val loss 0.0781 (epoch 60)   ~420 min left in this block
+[3/150] lr 0.0001  wd 1e-05  batch 4  epochs 60  seed 44: val loss 0.0772 (epoch 59)   ~417 min left in this block
+[4/150] lr 0.0001  wd 1e-05  batch 8  epochs 60  seed 42: val loss 0.0811 (epoch 59)   ~396 min left in this block
+[5/150] lr 0.0001  wd 1e-05  batch 8  epochs 60  seed 43: val loss 0.0911 (epoch 60)   ~382 min left in this block
+[6/150] lr 0.0001  wd 1e-05  batch 8  epochs 60  seed 44: val loss 0.0916 (epoch 56)   ~372 min left in this block
+[7/150] lr 0.0001  wd 1e-05  batch 16  epochs 60  seed 42: val loss 0.0872 (epoch 59)   ~361 min left in this block
+[8/150] lr 0.0001  wd 1e-05  batch 16  epochs 60  seed 43: val loss 0.0969 (epoch 60)   ~352 min left in this block
+[9/150] lr 0.0001  wd 1e-05  batch 16  epochs 60  seed 44: val loss 0.0956 (epoch 58)   ~345 min left in this block
+[10/150] lr 0.0001  wd 1e-05  batch 32  epochs 60  seed 42: val loss 0.0932 (epoch 59)   ~338 min left in this block
+[11/150] lr 0.0001  wd 1e-05  batch 32  epochs 60  seed 43: val loss 0.1042 (epoch 60)   ~332 min left in this block
+[12/150] lr 0.0001  wd 1e-05  batch 32  epochs 60  seed 44: val loss 0.1077 (epoch 59)   ~326 min left in this block
+[13/150] lr 0.0001  wd 1e-05  batch 64  epochs 60  seed 42: val loss 0.0999 (epoch 59)   ~321 min left in this block
+[14/150] lr 0.0001  wd 1e-05  batch 64  epochs 60  seed 43: val loss 0.1172 (epoch 56)   ~316 min left in this block
+[15/150] lr 0.0001  wd 1e-05  batch 64  epochs 60  seed 44: val loss 0.1191 (epoch 52)   ~312 min left in this block
+[16/150] lr 0.0001  wd 0.0001  batch 4  epochs 60  seed 42: val loss 0.0758 (epoch 57)   ~314 min left in this block
+[17/150] lr 0.0001  wd 0.0001  batch 4  epochs 60  seed 43: val loss 0.0781 (epoch 60)   ~315 min left in this block
+[18/150] lr 0.0001  wd 0.0001  batch 4  epochs 60  seed 44: val loss 0.0772 (epoch 59)   ~316 min left in this block
+[19/150] lr 0.0001  wd 0.001  batch 4  epochs 60  seed 42: val loss 0.0750 (epoch 57)   ~317 min left in this block
+[20/150] lr 0.0001  wd 0.001  batch 4  epochs 60  seed 43: val loss 0.0804 (epoch 60)   ~317 min left in this block
+[21/150] lr 0.0001  wd 0.001  batch 4  epochs 60  seed 44: val loss 0.0793 (epoch 59)   ~317 min left in this block
+[22/150] lr 0.0001  wd 0.01  batch 4  epochs 60  seed 42: val loss 0.0768 (epoch 57)   ~317 min left in this block
+[23/150] lr 0.0001  wd 0.01  batch 4  epochs 60  seed 43: val loss 0.0812 (epoch 60)   ~316 min left in this block
+[24/150] lr 0.0001  wd 0.01  batch 4  epochs 60  seed 44: val loss 0.0788 (epoch 59)   ~316 min left in this block
+[25/150] lr 0.0001  wd 0.1  batch 4  epochs 60  seed 42: val loss 0.0756 (epoch 57)   ~315 min left in this block
+[26/150] lr 0.0001  wd 0.1  batch 4  epochs 60  seed 43: val loss 0.0783 (epoch 60)   ~314 min left in this block
+[27/150] lr 0.0001  wd 0.1  batch 4  epochs 60  seed 44: val loss 0.0778 (epoch 56)   ~313 min left in this block
+[28/150] lr 0.0001  wd 1  batch 4  epochs 60  seed 42: val loss 0.0852 (epoch 59)   ~311 min left in this block
+[29/150] lr 0.0001  wd 1  batch 4  epochs 60  seed 43: val loss 0.0934 (epoch 60)   ~310 min left in this block
+[30/150] lr 0.0001  wd 1  batch 4  epochs 60  seed 44: val loss 0.0884 (epoch 59)   ~308 min left in this block
+[31/150] lr 0.0003  wd 1e-05  batch 4  epochs 60  seed 42: val loss 0.0550 (epoch 57)   ~307 min left in this block
+[32/150] lr 0.0003  wd 1e-05  batch 4  epochs 60  seed 43: val loss 0.0604 (epoch 60)   ~305 min left in this block
+[33/150] lr 0.0003  wd 1e-05  batch 4  epochs 60  seed 44: val loss 0.0591 (epoch 59)   ~303 min left in this block
+[34/150] lr 0.0003  wd 1e-05  batch 8  epochs 60  seed 42: val loss 0.0618 (epoch 59)   ~300 min left in this block
+[35/150] lr 0.0003  wd 1e-05  batch 8  epochs 60  seed 43: val loss 0.0683 (epoch 60)   ~297 min left in this block
+[36/150] lr 0.0003  wd 1e-05  batch 8  epochs 60  seed 44: val loss 0.0617 (epoch 59)   ~293 min left in this block
+[37/150] lr 0.0003  wd 1e-05  batch 16  epochs 60  seed 42: val loss 0.0705 (epoch 59)   ~289 min left in this block
+[38/150] lr 0.0003  wd 1e-05  batch 16  epochs 60  seed 43: val loss 0.0742 (epoch 60)   ~286 min left in this block
+[39/150] lr 0.0003  wd 1e-05  batch 16  epochs 60  seed 44: val loss 0.0709 (epoch 58)   ~282 min left in this block
+[40/150] lr 0.0003  wd 1e-05  batch 32  epochs 60  seed 42: val loss 0.0775 (epoch 59)   ~278 min left in this block
+[41/150] lr 0.0003  wd 1e-05  batch 32  epochs 60  seed 43: val loss 0.0821 (epoch 60)   ~275 min left in this block
+[42/150] lr 0.0003  wd 1e-05  batch 32  epochs 60  seed 44: val loss 0.0830 (epoch 59)   ~271 min left in this block
+[43/150] lr 0.0003  wd 1e-05  batch 64  epochs 60  seed 42: val loss 0.0816 (epoch 59)   ~268 min left in this block
+[44/150] lr 0.0003  wd 1e-05  batch 64  epochs 60  seed 43: val loss 0.0905 (epoch 60)   ~264 min left in this block
+[45/150] lr 0.0003  wd 1e-05  batch 64  epochs 60  seed 44: val loss 0.0914 (epoch 56)   ~261 min left in this block
+[46/150] lr 0.0003  wd 0.0001  batch 4  epochs 60  seed 42: val loss 0.0572 (epoch 57)   ~259 min left in this block
+[47/150] lr 0.0003  wd 0.0001  batch 4  epochs 60  seed 43: val loss 0.0604 (epoch 60)   ~257 min left in this block
+[48/150] lr 0.0003  wd 0.0001  batch 4  epochs 60  seed 44: val loss 0.0591 (epoch 59)   ~256 min left in this block
+[49/150] lr 0.0003  wd 0.001  batch 4  epochs 60  seed 42: val loss 0.0550 (epoch 57)   ~254 min left in this block
+[50/150] lr 0.0003  wd 0.001  batch 4  epochs 60  seed 43: val loss 0.0594 (epoch 60)   ~252 min left in this block
+[51/150] lr 0.0003  wd 0.001  batch 4  epochs 60  seed 44: val loss 0.0547 (epoch 59)   ~250 min left in this block
+[52/150] lr 0.0003  wd 0.01  batch 4  epochs 60  seed 42: val loss 0.0550 (epoch 57)   ~248 min left in this block
+[53/150] lr 0.0003  wd 0.01  batch 4  epochs 60  seed 43: val loss 0.0612 (epoch 60)   ~246 min left in this block
+[54/150] lr 0.0003  wd 0.01  batch 4  epochs 60  seed 44: val loss 0.0595 (epoch 59)   ~244 min left in this block
+[55/150] lr 0.0003  wd 0.1  batch 4  epochs 60  seed 42: val loss 0.0559 (epoch 57)   ~242 min left in this block
+[56/150] lr 0.0003  wd 0.1  batch 4  epochs 60  seed 43: val loss 0.0623 (epoch 45)   ~240 min left in this block
+[57/150] lr 0.0003  wd 0.1  batch 4  epochs 60  seed 44: val loss 0.0581 (epoch 59)   ~238 min left in this block
+[58/150] lr 0.0003  wd 1  batch 4  epochs 60  seed 42: val loss 0.0737 (epoch 57)   ~236 min left in this block
+[59/150] lr 0.0003  wd 1  batch 4  epochs 60  seed 43: val loss 0.0751 (epoch 49)   ~233 min left in this block
+[60/150] lr 0.0003  wd 1  batch 4  epochs 60  seed 44: val loss 0.0679 (epoch 51)   ~231 min left in this block
+[61/150] lr 0.001  wd 1e-05  batch 4  epochs 60  seed 42: val loss 0.0376 (epoch 53)   ~229 min left in this block
+[62/150] lr 0.001  wd 1e-05  batch 4  epochs 60  seed 43: val loss 0.0387 (epoch 58)   ~227 min left in this block
+[63/150] lr 0.001  wd 1e-05  batch 4  epochs 60  seed 44: val loss 0.0440 (epoch 59)   ~225 min left in this block
+[64/150] lr 0.001  wd 1e-05  batch 8  epochs 60  seed 42: val loss 0.0389 (epoch 59)   ~222 min left in this block
+[65/150] lr 0.001  wd 1e-05  batch 8  epochs 60  seed 43: val loss 0.0397 (epoch 60)   ~219 min left in this block
+[66/150] lr 0.001  wd 1e-05  batch 8  epochs 60  seed 44: val loss 0.0423 (epoch 59)   ~216 min left in this block
+[67/150] lr 0.001  wd 1e-05  batch 16  epochs 60  seed 42: val loss 0.0415 (epoch 59)   ~213 min left in this block
+[68/150] lr 0.001  wd 1e-05  batch 16  epochs 60  seed 43: val loss 0.0484 (epoch 60)   ~210 min left in this block
+[69/150] lr 0.001  wd 1e-05  batch 16  epochs 60  seed 44: val loss 0.0445 (epoch 59)   ~207 min left in this block
+[70/150] lr 0.001  wd 1e-05  batch 32  epochs 60  seed 42: val loss 0.0575 (epoch 59)   ~204 min left in this block
+[71/150] lr 0.001  wd 1e-05  batch 32  epochs 60  seed 43: val loss 0.0533 (epoch 60)   ~201 min left in this block
+[72/150] lr 0.001  wd 1e-05  batch 32  epochs 60  seed 44: val loss 0.0569 (epoch 59)   ~198 min left in this block
+[73/150] lr 0.001  wd 1e-05  batch 64  epochs 60  seed 42: val loss 0.0569 (epoch 59)   ~195 min left in this block
+[74/150] lr 0.001  wd 1e-05  batch 64  epochs 60  seed 43: val loss 0.0609 (epoch 60)   ~192 min left in this block
+[75/150] lr 0.001  wd 1e-05  batch 64  epochs 60  seed 44: val loss 0.0633 (epoch 59)   ~189 min left in this block
+[76/150] lr 0.001  wd 0.0001  batch 4  epochs 60  seed 42: val loss 0.0361 (epoch 53)   ~187 min left in this block
+[77/150] lr 0.001  wd 0.0001  batch 4  epochs 60  seed 43: val loss 0.0387 (epoch 60)   ~184 min left in this block
+[78/150] lr 0.001  wd 0.0001  batch 4  epochs 60  seed 44: val loss 0.0424 (epoch 59)   ~182 min left in this block
+[79/150] lr 0.001  wd 0.001  batch 4  epochs 60  seed 42: val loss 0.0433 (epoch 60)   ~180 min left in this block
+[80/150] lr 0.001  wd 0.001  batch 4  epochs 60  seed 43: val loss 0.0385 (epoch 60)   ~178 min left in this block
+[81/150] lr 0.001  wd 0.001  batch 4  epochs 60  seed 44: val loss 0.0409 (epoch 59)   ~175 min left in this block
+[82/150] lr 0.001  wd 0.01  batch 4  epochs 60  seed 42: val loss 0.0384 (epoch 53)   ~173 min left in this block
+[83/150] lr 0.001  wd 0.01  batch 4  epochs 60  seed 43: val loss 0.0373 (epoch 58)   ~171 min left in this block
+[84/150] lr 0.001  wd 0.01  batch 4  epochs 60  seed 44: val loss 0.0432 (epoch 59)   ~168 min left in this block
+[85/150] lr 0.001  wd 0.1  batch 4  epochs 60  seed 42: val loss 0.0421 (epoch 53)   ~166 min left in this block
+[86/150] lr 0.001  wd 0.1  batch 4  epochs 60  seed 43: val loss 0.0426 (epoch 57)   ~164 min left in this block
+[87/150] lr 0.001  wd 0.1  batch 4  epochs 60  seed 44: val loss 0.0432 (epoch 57)   ~161 min left in this block
+[88/150] lr 0.001  wd 1  batch 4  epochs 60  seed 42: val loss 0.0644 (epoch 57)   ~159 min left in this block
+[89/150] lr 0.001  wd 1  batch 4  epochs 60  seed 43: val loss 0.0738 (epoch 60)   ~157 min left in this block
+[90/150] lr 0.001  wd 1  batch 4  epochs 60  seed 44: val loss 0.0747 (epoch 56)   ~154 min left in this block
+[91/150] lr 0.003  wd 1e-05  batch 4  epochs 60  seed 42: val loss 0.0436 (epoch 60)   ~152 min left in this block
+[92/150] lr 0.003  wd 1e-05  batch 4  epochs 60  seed 43: val loss 0.0476 (epoch 44)   ~149 min left in this block
+[93/150] lr 0.003  wd 1e-05  batch 4  epochs 60  seed 44: val loss 0.0456 (epoch 59)   ~147 min left in this block
+[94/150] lr 0.003  wd 1e-05  batch 8  epochs 60  seed 42: val loss 0.0444 (epoch 59)   ~144 min left in this block
+[95/150] lr 0.003  wd 1e-05  batch 8  epochs 60  seed 43: val loss 0.0442 (epoch 57)   ~142 min left in this block
+[96/150] lr 0.003  wd 1e-05  batch 8  epochs 60  seed 44: val loss 0.0428 (epoch 57)   ~139 min left in this block
+[97/150] lr 0.003  wd 1e-05  batch 16  epochs 60  seed 42: val loss 0.0439 (epoch 59)   ~136 min left in this block
+[98/150] lr 0.003  wd 1e-05  batch 16  epochs 60  seed 43: val loss 0.0431 (epoch 60)   ~133 min left in this block
+[99/150] lr 0.003  wd 1e-05  batch 16  epochs 60  seed 44: val loss 0.0483 (epoch 58)   ~130 min left in this block
+[100/150] lr 0.003  wd 1e-05  batch 32  epochs 60  seed 42: val loss 0.0525 (epoch 59)   ~128 min left in this block
+[101/150] lr 0.003  wd 1e-05  batch 32  epochs 60  seed 43: val loss 0.0413 (epoch 59)   ~125 min left in this block
+[102/150] lr 0.003  wd 1e-05  batch 32  epochs 60  seed 44: val loss 0.0483 (epoch 59)   ~122 min left in this block
+[103/150] lr 0.003  wd 1e-05  batch 64  epochs 60  seed 42: val loss 0.0545 (epoch 59)   ~119 min left in this block
+[104/150] lr 0.003  wd 1e-05  batch 64  epochs 60  seed 43: val loss 0.0485 (epoch 60)   ~117 min left in this block
+[105/150] lr 0.003  wd 1e-05  batch 64  epochs 60  seed 44: val loss 0.0521 (epoch 59)   ~114 min left in this block
+device: mps | PyTorch 2.15.0 | Python 3.12.16
+is_shear    0    1
+split             
+test      200  200
+train     600  600
+val       200  200
+one batch: (32, 3, 120, 160) (32, 3)
+train targets mean: [ 0.  0. -0.]  std: [1. 1. 1.]
+val loss of always predicting the training mean: 1.1491
+smallcnn: output (32, 3), 98,307 parameters
+smallresnet: output (32, 3), 305,667 parameters
+resnet18: output (32, 3), 11,178,051 parameters
+mobilenetv3_bn01: output (32, 3), 1,520,931 parameters
+smallresnet stage 1 winner: lr 0.001, wd 0.0001, batch 4: val loss 0.0391 (std 0.0031)
+   edge rule: wd winner 0.0001 is the smallest value -> adding 1e-05
+smallresnet, stage 1: 9 runs to do (216 already done)
+[1/9] lr 0.01  wd 1e-05  batch 16  epochs 60  seed 42: val loss 0.0522 (epoch 59)   ~26 min left in this block
+[2/9] lr 0.01  wd 1e-05  batch 16  epochs 60  seed 43: val loss 0.0563 (epoch 60)   ~23 min left in this block
+device: mps | PyTorch 2.15.0 | Python 3.12.16
+is_shear    0    1
+split             
+test      200  200
+train     600  600
+val       200  200
+one batch: (32, 3, 120, 160) (32, 3)
+train targets mean: [ 0.  0. -0.]  std: [1. 1. 1.]
+val loss of always predicting the training mean: 1.1491
+smallcnn: output (32, 3), 98,307 parameters
+smallresnet: output (32, 3), 305,667 parameters
+resnet18: output (32, 3), 11,178,051 parameters
+mobilenetv3_bn01: output (32, 3), 1,520,931 parameters
+smallresnet stage 1 winner: lr 0.003, wd 0.1, batch 16: val loss 0.0412 (std 0.0034)
+   edge rule: wd winner 0.1 is the largest value -> adding 1
+   edge rule: bs winner 16 is the smallest value -> adding 8
+smallresnet stage 1 winner: lr 0.001, wd 0.0001, batch 8: val loss 0.0398 (std 0.0013)
+   edge rule: wd winner 0.0001 is the smallest value -> adding 1e-05
+   edge rule: bs winner 8 is the smallest value -> adding 4
+smallresnet, stage 1: 43 runs to do (407 already done)
+[1/43] lr 0.003  wd 0.0001  batch 4  epochs 60  seed 42: val loss 0.0439 (epoch 60)   ~159 min left in this block
+[2/43] lr 0.003  wd 0.0001  batch 4  epochs 60  seed 43: val loss 0.0451 (epoch 50)   ~159 min left in this block
+[3/43] lr 0.003  wd 0.0001  batch 4  epochs 60  seed 44: val loss 0.0482 (epoch 52)   ~157 min left in this block
+[4/43] lr 0.003  wd 0.001  batch 4  epochs 60  seed 42: val loss 0.0482 (epoch 53)   ~162 min left in this block
+[5/43] lr 0.003  wd 0.001  batch 4  epochs 60  seed 43: val loss 0.0504 (epoch 58)   ~158 min left in this block
+[6/43] lr 0.003  wd 0.001  batch 4  epochs 60  seed 44: val loss 0.0450 (epoch 52)   ~152 min left in this block
+[7/43] lr 0.003  wd 0.01  batch 4  epochs 60  seed 42: val loss 0.0418 (epoch 53)   ~146 min left in this block
+[8/43] lr 0.003  wd 0.01  batch 4  epochs 60  seed 43: val loss 0.0515 (epoch 50)   ~141 min left in this block
+[9/43] lr 0.003  wd 0.01  batch 4  epochs 60  seed 44: val loss 0.0502 (epoch 57)   ~137 min left in this block
+[10/43] lr 0.003  wd 0.1  batch 4  epochs 60  seed 42: val loss 0.0522 (epoch 53)   ~133 min left in this block
+[11/43] lr 0.003  wd 0.1  batch 4  epochs 60  seed 43: val loss 0.0503 (epoch 57)   ~130 min left in this block
+[12/43] lr 0.003  wd 0.1  batch 4  epochs 60  seed 44: val loss 0.0502 (epoch 57)   ~127 min left in this block
+[13/43] lr 0.003  wd 1  batch 4  epochs 60  seed 42: val loss 0.9197 (epoch 8)   ~123 min left in this block
+[14/43] lr 0.003  wd 1  batch 4  epochs 60  seed 43: val loss 0.9099 (epoch 4)   ~118 min left in this block
+[15/43] lr 0.003  wd 1  batch 4  epochs 60  seed 44: val loss 1.0105 (epoch 6)   ~112 min left in this block
+[16/43] lr 0.01  wd 1e-05  batch 4  epochs 60  seed 42: val loss 0.0584 (epoch 55)   ~106 min left in this block
+[17/43] lr 0.01  wd 1e-05  batch 4  epochs 60  seed 43: val loss 0.0650 (epoch 60)   ~101 min left in this block
+[18/43] lr 0.01  wd 1e-05  batch 4  epochs 60  seed 44: val loss 0.0660 (epoch 50)   ~96 min left in this block
+[19/43] lr 0.01  wd 1e-05  batch 8  epochs 60  seed 42: val loss 0.0513 (epoch 59)   ~90 min left in this block
+[20/43] lr 0.01  wd 1e-05  batch 8  epochs 60  seed 43: val loss 0.0534 (epoch 60)   ~85 min left in this block
+[21/43] lr 0.01  wd 1e-05  batch 8  epochs 60  seed 44: val loss 0.0601 (epoch 57)   ~80 min left in this block
+[22/43] lr 0.01  wd 1e-05  batch 16  epochs 60  seed 44: val loss 0.0514 (epoch 58)   ~75 min left in this block
+[23/43] lr 0.01  wd 1e-05  batch 32  epochs 60  seed 42: val loss 0.0520 (epoch 59)   ~70 min left in this block
+[24/43] lr 0.01  wd 1e-05  batch 32  epochs 60  seed 43: val loss 0.0446 (epoch 60)   ~65 min left in this block
+[25/43] lr 0.01  wd 1e-05  batch 32  epochs 60  seed 44: val loss 0.0477 (epoch 59)   ~61 min left in this block
+[26/43] lr 0.01  wd 1e-05  batch 64  epochs 60  seed 42: val loss 0.0575 (epoch 59)   ~57 min left in this block
+[27/43] lr 0.01  wd 1e-05  batch 64  epochs 60  seed 43: val loss 0.0622 (epoch 59)   ~53 min left in this block
+[28/43] lr 0.01  wd 1e-05  batch 64  epochs 60  seed 44: val loss 0.0614 (epoch 59)   ~49 min left in this block
+[29/43] lr 0.01  wd 0.0001  batch 4  epochs 60  seed 42: val loss 0.1054 (epoch 56)   ~45 min left in this block
+[30/43] lr 0.01  wd 0.0001  batch 4  epochs 60  seed 43: val loss 0.0545 (epoch 60)   ~42 min left in this block
