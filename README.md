@@ -12,9 +12,11 @@ Tactile perception from GelSight images: shape classification and contact force 
 | `splits/` | Split files and training statistics |
 | `results/` | CSV results written by the notebooks |
 | `figures/` | Figures written by the notebooks |
-| `tools/` | Helper scripts (headless notebook runner, tuning runner, results comparison) |
+| `tools/` | Helper scripts (headless notebook runner, tuning runner, results comparison, model-folder check) |
+| `submission/02411750/` | Model folder: `predict.py`, `requirements.txt` and force statistics (weights not stored here) |
+| `submission/colab_check_02411750.ipynb` | Colab self-check of the model folder (dataset README section 4.3) |
 
-The dataset (`data/`) and trained weights (`checkpoints/`) are not stored in this repository.
+The dataset (`data/`) and trained weights (`checkpoints/`, `*.pt`) are not stored in this repository.
 
 ## Setup
 

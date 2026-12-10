@@ -1,0 +1,1 @@
+# No extra packages: predict.py only uses torch, torchvision, pandas and pillow, which Colab already has.

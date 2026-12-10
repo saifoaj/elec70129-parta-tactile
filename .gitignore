@@ -11,3 +11,5 @@ __pycache__/
 .DS_Store
 # Old notebook copies
 backups/
+# Zipped model folder (contains the weights)
+*.zip

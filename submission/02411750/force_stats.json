@@ -1,0 +1,13 @@
+{
+ "force_mean": [
+  -0.04025977666666666,
+  -0.030891052500000005,
+  -0.6821367291666667
+ ],
+ "force_std": [
+  0.26539283808632264,
+  0.28672790681166166,
+  0.46261774789034343
+ ],
+ "source": "training-split mean and std of fx, fy, fz in newtons (splits/stats.json)"
+}
