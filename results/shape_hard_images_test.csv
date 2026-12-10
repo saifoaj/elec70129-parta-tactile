@@ -1,0 +1,10 @@
+filename,true,n_wrong,pred,models,true_name,pred_name
+images/moon/moon_0398.jpg,4,5,8,"mobilenetv3_bn01, smallcnn, smallresnet",moon,triangle
+images/rectangle/rectangle_0414.jpg,5,3,0,smallcnn,rectangle,cylinder
+images/dots/dots_0407.jpg,1,2,4,mobilenetv3_bn01,dots,moon
+images/hexagon/hexagon_0191.jpg,2,2,5,mobilenetv3_bn01,hexagon,rectangle
+images/rectangle/rectangle_0016.jpg,5,2,2,"mobilenetv3_bn01, resnet18",rectangle,hexagon
+images/hexagon/hexagon_0149.jpg,2,1,5,mobilenetv3_bn01,hexagon,rectangle
+images/moon/moon_0378.jpg,4,1,8,smallcnn,moon,triangle
+images/rectangle/rectangle_0106.jpg,5,1,2,resnet18,rectangle,hexagon
+images/rectangle/rectangle_0412.jpg,5,1,0,smallcnn,rectangle,cylinder

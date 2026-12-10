@@ -1,5 +1,5 @@
 model,params,ms_per_image_mps,ms_per_image_cpu
-smallcnn,99210,0.591,0.743
-smallresnet,306570,1.188,1.835
-resnet18,11181642,2.086,4.262
-mobilenetv3_bn01,1528106,2.664,33.125
+smallcnn,99210,0.433,0.719
+smallresnet,306570,1.005,1.598
+resnet18,11181642,1.88,3.724
+mobilenetv3_bn01,1528106,2.413,32.027
