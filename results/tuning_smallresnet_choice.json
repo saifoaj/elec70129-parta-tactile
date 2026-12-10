@@ -1,0 +1,14 @@
+{
+ "model": "smallresnet",
+ "run_name": "smallresnet_tuned_ep60",
+ "lr": 0.001,
+ "wd": 0.0001,
+ "bs": 4,
+ "epochs": 60,
+ "val_loss_mean": 0.039053055544694265,
+ "val_loss_std": 0.0031445854513555208,
+ "default_val_loss_mean": 0.05480183730522792,
+ "default_val_loss_std": 0.001690105939547948,
+ "n_runs": 462,
+ "wall_hours": 18.635338768135885
+}

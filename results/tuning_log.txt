@@ -492,3 +492,48 @@ smallresnet, stage 1: 43 runs to do (407 already done)
 [28/43] lr 0.01  wd 1e-05  batch 64  epochs 60  seed 44: val loss 0.0614 (epoch 59)   ~49 min left in this block
 [29/43] lr 0.01  wd 0.0001  batch 4  epochs 60  seed 42: val loss 0.1054 (epoch 56)   ~45 min left in this block
 [30/43] lr 0.01  wd 0.0001  batch 4  epochs 60  seed 43: val loss 0.0545 (epoch 60)   ~42 min left in this block
+[31/43] lr 0.01  wd 0.0001  batch 4  epochs 60  seed 44: val loss 0.0594 (epoch 59)   ~39 min left in this block
+[32/43] lr 0.01  wd 0.001  batch 4  epochs 60  seed 42: val loss 0.0592 (epoch 43)   ~35 min left in this block
+[33/43] lr 0.01  wd 0.001  batch 4  epochs 60  seed 43: val loss 0.0555 (epoch 44)   ~32 min left in this block
+[34/43] lr 0.01  wd 0.001  batch 4  epochs 60  seed 44: val loss 0.0664 (epoch 53)   ~29 min left in this block
+[35/43] lr 0.01  wd 0.01  batch 4  epochs 60  seed 42: val loss 0.0680 (epoch 51)   ~26 min left in this block
+[36/43] lr 0.01  wd 0.01  batch 4  epochs 60  seed 43: val loss 0.0500 (epoch 59)   ~23 min left in this block
+[37/43] lr 0.01  wd 0.01  batch 4  epochs 60  seed 44: val loss 0.0674 (epoch 55)   ~19 min left in this block
+[38/43] lr 0.01  wd 0.1  batch 4  epochs 60  seed 42: val loss 0.1579 (epoch 57)   ~16 min left in this block
+[39/43] lr 0.01  wd 0.1  batch 4  epochs 60  seed 43: val loss 0.1157 (epoch 56)   ~13 min left in this block
+[40/43] lr 0.01  wd 0.1  batch 4  epochs 60  seed 44: val loss 0.0931 (epoch 60)   ~10 min left in this block
+[41/43] lr 0.01  wd 1  batch 4  epochs 60  seed 42: val loss 1.1251 (epoch 1)   ~6 min left in this block
+[42/43] lr 0.01  wd 1  batch 4  epochs 60  seed 43: val loss 1.1446 (epoch 7)   ~3 min left in this block
+[43/43] lr 0.01  wd 1  batch 4  epochs 60  seed 44: val loss 1.1453 (epoch 11)   ~0 min left in this block
+smallresnet stage 1 winner: lr 0.001, wd 0.0001, batch 4: val loss 0.0391 (std 0.0031)
+smallresnet, stage 2: 9 runs to do (0 already done)
+[1/9] lr 0.001  wd 0.0001  batch 4  epochs 60  seed 42: val loss 0.0361 (epoch 53)   ~24 min left in this block
+[2/9] lr 0.001  wd 0.0001  batch 4  epochs 60  seed 43: val loss 0.0387 (epoch 60)   ~21 min left in this block
+[3/9] lr 0.001  wd 0.0001  batch 4  epochs 60  seed 44: val loss 0.0424 (epoch 59)   ~18 min left in this block
+[4/9] lr 0.001  wd 0.0001  batch 4  epochs 90  seed 42: val loss 0.0351 (epoch 85)   ~17 min left in this block
+[5/9] lr 0.001  wd 0.0001  batch 4  epochs 90  seed 43: val loss 0.0398 (epoch 86)   ~14 min left in this block
+[6/9] lr 0.001  wd 0.0001  batch 4  epochs 90  seed 44: val loss 0.0438 (epoch 73)   ~11 min left in this block
+[7/9] lr 0.001  wd 0.0001  batch 4  epochs 120  seed 42: val loss 0.0395 (epoch 112)   ~8 min left in this block
+[8/9] lr 0.001  wd 0.0001  batch 4  epochs 120  seed 43: val loss 0.0393 (epoch 116)   ~4 min left in this block
+[9/9] lr 0.001  wd 0.0001  batch 4  epochs 120  seed 44: val loss 0.0413 (epoch 102)   ~0 min left in this block
+smallresnet stage 2 winner: 60 epochs: val loss 0.0391 (std 0.0031)
+   edge rule: epochs winner 60 is the smallest value -> adding 30
+smallresnet, stage 2: 3 runs to do (9 already done)
+[1/3] lr 0.001  wd 0.0001  batch 4  epochs 30  seed 42: val loss 0.0416 (epoch 30)   ~3 min left in this block
+[2/3] lr 0.001  wd 0.0001  batch 4  epochs 30  seed 43: val loss 0.0423 (epoch 30)   ~1 min left in this block
+[3/3] lr 0.001  wd 0.0001  batch 4  epochs 30  seed 44: val loss 0.0472 (epoch 30)   ~0 min left in this block
+smallresnet stage 2 winner: 60 epochs: val loss 0.0391 (std 0.0031)
+{
+ "model": "smallresnet",
+ "run_name": "smallresnet_tuned_ep60",
+ "lr": 0.001,
+ "wd": 0.0001,
+ "bs": 4,
+ "epochs": 60,
+ "val_loss_mean": 0.039053055544694265,
+ "val_loss_std": 0.0031445854513555208,
+ "default_val_loss_mean": 0.05480183730522792,
+ "default_val_loss_std": 0.001690105939547948,
+ "n_runs": 462,
+ "wall_hours": 18.635338768135885
+}
