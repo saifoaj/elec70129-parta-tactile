@@ -13,9 +13,9 @@ Tactile perception from GelSight images: shape classification and contact force 
 | `tools/run_notebook.py` | Runs a notebook top to bottom in a fresh kernel and saves its outputs |
 | `tools/compare_results.py` | Compares two `results/` folders number by number (used to confirm a from-scratch rerun reproduces every result) |
 | `tools/check_predict.py` | Checks the model folder's `predict.py` against the notebooks' own test predictions |
-| `tools/make_zip.py` | Builds the submission zip (report, `code/`, model folder) and checks it |
+| `tools/make_zip.py` | Builds the submission zip (report, `code/`, model folder) in `submission/` and checks it |
 | `submission/02411750/` | The model folder (`predict.py`, `requirements.txt`, force statistics, weights). In the submission zip it sits beside `code/` as `02411750/` |
-| `submission/colab_check_02411750.ipynb` | Colab self-check of the model folder (dataset README, section 4.3) |
+| `submission/colab_check_02411750.ipynb` | Colab self-check of the model folder (dataset README, section 4.3); upload the submission zip when it asks |
 
 ## Running
 

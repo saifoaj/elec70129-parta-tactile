@@ -1,4 +1,4 @@
-"""Build the Canvas zip: DL_Coursework_<Name>_<CID>.zip with the report PDF, code/ and the model folder.
+"""Build the Canvas zip: submission/DL_Coursework_<Name>_<CID>.zip with the report PDF, code/ and the model folder.
 
 Run from the PartA folder:
     python tools/make_zip.py --name <YourName> --pdf <path to report.pdf>
@@ -71,9 +71,9 @@ def main():
     assert not stray_weights, f"weights outside the model folder: {stray_weights}"
     assert not example_copies, f"these are the example checkpoints: {example_copies}"
 
-    out = ROOT / f"DL_Coursework_{args.name}_{CID}.zip"
+    out = ROOT / "submission" / f"DL_Coursework_{args.name}_{CID}.zip"
     if args.dry_run:
-        print(f"dry run: would write {out.name}")
+        print(f"dry run: would write {out.relative_to(ROOT)}")
         return
 
     with zipfile.ZipFile(out, "w", compression=zipfile.ZIP_DEFLATED) as z:
@@ -87,7 +87,7 @@ def main():
         assert len(names) == len(items) and len(set(names)) == len(names), "file count mismatch"
         for src, arc in items:
             assert z.read(arc) == src.read_bytes(), f"{arc} differs from {src}"
-    print(f"wrote {out.name} ({out.stat().st_size / 1e6:.1f} MB); every file read back and matches its source")
+    print(f"wrote {out.relative_to(ROOT)} ({out.stat().st_size / 1e6:.1f} MB); every file read back and matches its source")
     print(f"Next: unzip it somewhere else and run  .venv/bin/python tools/check_predict.py <that folder>/{CID} 42 44")
 
 
