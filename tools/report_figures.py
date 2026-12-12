@@ -4,7 +4,8 @@ Run from the PartA folder:  .venv/bin/python tools/report_figures.py
 Writes figures/report_data_overview, figures/report_confusion_test and figures/report_tuning_val (.pdf and .png).
 
 - report_data_overview: one training image per shape class (the first of the 3 drawn per class in
-  01_data section 4.2), the press and shear image of one training contact, and the tangential force
+  01_data section 4.2), the number of images per class (all 2,000 shape images, from
+  splits/shape_split.csv), the press and shear image of one training contact, and the tangential force
   of all 2,000 force images (press and shear separately), from splits/force_split.csv.
 - report_confusion_test: the four test confusion matrices of 02_shape section 9 (3 seeds summed),
   redrawn to fit one IEEE column, from results/<model>_test_predictions.csv.
@@ -57,26 +58,37 @@ def data_overview():
     box = lambda x, y, w, h: fig.add_axes([x / W, y / H, w / W, h / H])      # position in inches
     label = lambda x, y, text: fig.text(x / W, y / H, text, fontsize=7, color=INK, weight="bold", va="bottom")
 
-    tw, th, gap = 0.72, 0.54, 0.035                       # (a) 2 x 5 tiles, 320 x 240 images
+    tw, th, gap = 0.6, 0.45, 0.035                        # (a) 2 x 5 tiles, 320 x 240 images
     label(0.0, 1.78, "(a) One training image per shape class")
     for k, (cid, name) in enumerate(zip(classes["class_id"], classes["class_name"])):
         f = shape[shape["class_id"] == cid].sample(3, random_state=0)["filename"].iloc[0]   # as in 01_data 4.2
-        ax = box(k % 5 * (tw + gap), 0.93 if k < 5 else 0.18, tw, th)
+        ax = box(k % 5 * (tw + gap), 1.02 if k < 5 else 0.30, tw, th)
         ax.imshow(Image.open(SHAPE_DIR / f)); ax.set_xticks([]); ax.set_yticks([])
         ax.set_title(name.replace("_", " "), pad=1.5, fontsize=6.5)
 
-    pw, ph = 1.0, 0.75                                    # (b) press and shear image of one contact
-    x0 = 5 * (tw + gap) + 0.22
-    label(x0, 1.78, f"(b) Contact {EXAMPLE_CONTACT}")
+    xb = 5 * (tw + gap) + 0.36                            # (b) images per class, all 2,000 shape images
+    ax = box(xb, 0.33, 0.72, 1.33)
+    label(xb - 0.33, 1.78, "(b) Images per class")
+    counts = shape.groupby("class_id").size().reindex(classes["class_id"])
+    ax.bar(counts.index, counts.values, width=0.7, color=PRESS)
+    ax.set(ylim=(0, 220), xlabel="class id", ylabel="images")
+    ax.set_xticks(range(10)); ax.set_yticks([0, 200])
+    ax.tick_params(axis="x", labelsize=5.5, length=0, pad=1.5)
+    ax.xaxis.labelpad = 1; ax.yaxis.labelpad = 0
+    tidy(ax); ax.grid(axis="x", visible=False)
+
+    pw, ph = 0.86, 0.645                                  # (c) press and shear image of one contact
+    x0 = xb + 0.72 + 0.2
+    label(x0, 1.78, f"(c) Contact {EXAMPLE_CONTACT}")
     rows = force[force["contact_id"] == EXAMPLE_CONTACT].sort_values("is_shear")
-    for (_, r), y in zip(rows.iterrows(), [0.88, 0.0]):
+    for (_, r), y in zip(rows.iterrows(), [0.93, 0.1]):
         ax = box(x0, y + 0.02, pw, ph)
         ax.imshow(Image.open(FORCE_DIR / r["filename"])); ax.set_xticks([]); ax.set_yticks([])
         ax.set_title("shear" if r["is_shear"] else "press", pad=1.5, fontsize=6.5)
 
-    x1 = x0 + pw + 0.5                                    # (c) tangential force of all 2,000 force images
+    x1 = x0 + pw + 0.45                                   # (d) tangential force of all 2,000 force images
     ax = box(x1, 0.33, W - x1 - 0.02, 1.38)
-    label(x1 - 0.35, 1.78, "(c) Tangential force")
+    label(x1 - 0.35, 1.78, "(d) Tangential force")
     for shear, colour, name in [(1, SHEAR, "shear"), (0, PRESS, "press")]:   # press drawn last, on top
         d = force[force["is_shear"] == shear]
         ax.scatter(d["fx"], d["fy"], s=2.0, color=colour, alpha=0.5, linewidths=0, label=f"{name} ({len(d):,})")
